@@ -1,0 +1,18 @@
+{
+  "name": "qqreport",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "QQ bot bridge for Claude Code: session notifications, session-id routed remote replies, QQ-side acknowledgements.",
+  "bin": {
+    "qqreport": "./plugin/bin/qqreport.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test:unit": "node test/router-unit.mjs && node test/notify-unit.mjs && node test/transcript-unit.mjs",
+    "test:mock": "node test/mock-e2e.mjs"
+  },
+  "license": "MIT"
+}

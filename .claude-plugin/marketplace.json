@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "qqreport-local",
+  "owner": {
+    "name": "QQReport"
+  },
+  "description": "Local marketplace for the QQReport Claude Code plugin",
+  "plugins": [
+    {
+      "name": "qqreport",
+      "source": "./plugin",
+      "description": "QQ bot bridge for Claude Code: session notifications, remote replies, QQ-side acknowledgements"
+    }
+  ]
+}

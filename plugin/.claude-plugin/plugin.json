@@ -1,0 +1,22 @@
+{
+  "name": "qqreport",
+  "version": "0.1.0",
+  "description": "Bridge Claude Code sessions to a QQ bot: stop/wait notifications, session-id routed remote replies, and QQ-side acknowledgements.",
+  "author": {
+    "name": "QQReport"
+  },
+  "keywords": [
+    "qq",
+    "qqbot",
+    "bridge",
+    "notifications",
+    "remote"
+  ],
+  "network": {
+    "hosts": [
+      "api.sgroup.qq.com",
+      "bots.qq.com"
+    ]
+  },
+  "license": "MIT"
+}
